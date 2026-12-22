@@ -1,6 +1,10 @@
 # Shaghaf | شغف
 
-Responsive showcase website for Shaghaf, built with React and Bootstrap. Portfolio project built for a client.
+Responsive showcase website for Shaghaf, a carpentry workshop specialized in high-quality woodwork. Built with React and Bootstrap as a portfolio project for a client.
+
+**Live demo:** [shaghaf-flame.vercel.app](https://shaghaf-flame.vercel.app)
+
+> This is a portfolio demo copy and is hidden from search engines.
 
 ## Screenshots
 
